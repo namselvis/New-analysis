@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jasnomad | Custom Websites & Web Development Training</title>
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+    <style>
+        :root {
+            --black: #000000;
+            --grey: #333333;
+            --light-grey: #f4f4f4;
+            --white: #ffffff;
+            --red: #e60000;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: var(--black);
+            color: var(--white);
+        }
+
+        header {
+            background-color: var(--grey);
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: var(--red);
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: var(--white);
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background: linear-gradient(to bottom, var(--grey), var(--black));
+        }
+
+        .btn {
+            background-color: var(--red);
+            color: var(--white);
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 20px;
+        }
+
+        .services, .how-it-works {
+            padding: 50px 20px;
+            background-color: var(--light-grey);
+            color: var(--black);
+            text-align: center;
+        }
+
+        .card {
+            background-color: var(--white);
+            padding: 20px;
+            margin: 20px;
+            display: inline-block;
+            width: 300px;
+            border-bottom: 5px solid var(--red);
+        }
+
+        footer {
+            background-color: var(--grey);
+            padding: 30px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">Jasnomad</div>
+    <nav>
+        <a href="#services">Services</a>
+        <a href="#train">Train</a>
+        <div id="g_id_onload"
+             data-client_id="YOUR_GOOGLE_CLIENT_ID"
+             data-callback="handleCredentialResponse">
+        </div>
+        <div class="g_id_signin" data-type="standard"></div>
+    </nav>
+</header>
+
+<div class="hero">
+    <h1>Build Your Digital Presence. Learn to Build It Yourself.</h1>
+    <p>Expert Website Development & Tech Training by Jasnomad.</p>
+    <a href="#payment" class="btn">Get a Website</a>
+</div>
+
+<div id="services" class="services">
+    <h2>Our Services</h2>
+    <div class="card">
+        <h3>Custom Website Building</h3>
+        <p>We build professional, responsive websites tailored to your needs.</p>
+    </div>
+    <div class="card">
+        <h3>Web Development Training</h3>
+        <p>Learn to build your own websites from scratch.</p>
+    </div>
+</div>
+
+<div id="payment" class="how-it-works">
+    <h2>How to Get Started</h2>
+    <p>1. Log in using your Google account.</p>
+    <p>2. Complete the secure payment process.</p>
+    <p>3. Send a confirmation email to <strong>namsnuwaherezae@gmail.com</strong>.</p>
+</div>
+
+<footer>
+    <p>Contact us: namsnuwaherezae@gmail.com</p>
+    <p>&copy; Copyright Jasnomad</p>
+</footer>
+
+<script>
+    function handleCredentialResponse(response) {
+        console.log("Encoded JWT ID token: " + response.credential);
+        // Handle successful login here
+    }
+</script>
+
+</body>
+</html>
